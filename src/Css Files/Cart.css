@@ -1,0 +1,123 @@
+/* ===== CART PAGE WRAPPER ===== */
+.cart-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+/* ===== CARD ===== */
+.cart-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* ===== HEADER ===== */
+.cart-header {
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+}
+
+.cart-header h4 {
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ===== EMPTY CART ===== */
+.cart-empty {
+  padding: 40px;
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+
+/* ===== TABLE ===== */
+.cart-table {
+  margin: 0;
+}
+
+.cart-table th {
+  background-color: #f8f9fa;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: #3b3a3a;
+}
+
+.cart-table td,
+.cart-table th {
+ 
+  vertical-align: middle;
+  padding: 16px;
+}
+
+/* ===== PRODUCT ROW ===== */
+.cart-table tbody tr {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cart-table tbody tr:hover {
+  background: rgba(221, 36, 118, 0.05);
+  transform: scale(1.01);
+}
+
+/* ===== QTY INPUT ===== */
+.cart-qty {
+  width: 70px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 6px;
+  outline: none;
+}
+
+.cart-qty:focus {
+  border-color: #dd2476;
+  box-shadow: 0 0 0 2px rgba(221, 36, 118, 0.2);
+}
+
+/* ===== REMOVE BUTTON ===== */
+.cart-remove {
+  background: transparent;
+  color: #dc3545;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.cart-remove:hover {
+  color: #a71d2a;
+}
+
+/* ===== TOTAL ROW ===== */
+.cart-total-row td {
+  background: #f8f9fa;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ===== TOTAL BOX ===== */
+.cart-total {
+  text-align: right;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #111, #333);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .cart-table th {
+    font-size: 12px;
+  }
+
+  .cart-table td {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,181 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f8;
+}
+
+/* ===== NAVBAR ===== */
+.shop-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.75);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* ===== NAV CONTENT ===== */
+.shop-nav-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== BRAND ===== */
+.shop-brand {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== LINKS ===== */
+.shop-links {
+  display: flex;
+  gap: 28px;
+}
+
+.shop-link {
+  position: relative;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* Underline animation */
+.shop-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.shop-link:hover::after {
+  width: 100%;
+}
+
+/* ===== CART ===== */
+.cart-link {
+  position: relative;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff !important;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(221, 36, 118, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(221, 36, 118, 0.5);
+}
+
+/* ===== CART BADGE ===== */
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #111;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .shop-nav-inner {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .shop-links {
+    gap: 18px;
+  }
+}
+/* Skeleton base */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #e0e0e0 25%,
+    #f5f5f5 37%,
+    #e0e0e0 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 6px;
+}
+
+/* Skeleton sizes */
+.skeleton-logo {
+  width: 140px;
+  height: 28px;
+}
+
+.skeleton-link {
+  width: 70px;
+  height: 20px;
+  margin-left: 15px;
+}
+
+/* Animation */
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+/* Skeleton loader */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #e0e0e0 25%,
+    #f2f2f2 37%,
+    #e0e0e0 63%
+  );
+  background-size: 400% 100%;
+  animation: skeleton 1.4s infinite;
+  border-radius: 6px;
+}
+
+.skeleton-brand {
+  width: 140px;
+  height: 26px;
+}
+
+.skeleton-link {
+  width: 70px;
+  height: 18px;
+  margin-left: 15px;
+}
+
+@keyframes skeleton {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+
